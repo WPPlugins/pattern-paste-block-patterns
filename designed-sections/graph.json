@@ -1,0 +1,91 @@
+{
+  "generated": "scripts/build-runtime-graph.mjs",
+  "core": {
+    "key": "core@1",
+    "id": "@patternpaste/designed-core-v1",
+    "js": "runtime/core/v1/core.js",
+    "css": "runtime/core/v1/core.css"
+  },
+  "editors": {
+    "editor@1": {
+      "handle": "patternpaste-designed-editor-v1",
+      "js": "runtime/editor/v1/editor.js",
+      "roles": "runtime/editor/v1/roles.js",
+      "kinds": [
+        "signoff"
+      ]
+    }
+  },
+  "modules": {
+    "motion-control@1": {
+      "id": "@patternpaste/designed-motion-control-v1",
+      "js": "runtime/motion-control/v1/motion-control.js",
+      "css": "runtime/motion-control/v1/motion-control.css",
+      "editor": null,
+      "render": null,
+      "requires": [],
+      "provides": [
+        "motionControl"
+      ],
+      "imports": [],
+      "attributes": {},
+      "kinds": [
+        "signoff"
+      ]
+    },
+    "marquee@1": {
+      "id": "@patternpaste/designed-marquee-v1",
+      "js": "runtime/marquee/v1/marquee.js",
+      "css": "runtime/marquee/v1/marquee.css",
+      "editor": "runtime/marquee/v1/editor-extension.js",
+      "render": "runtime/marquee/v1/render.php",
+      "requires": [
+        "motion-control@1"
+      ],
+      "provides": [
+        "marquee"
+      ],
+      "imports": [
+        "@patternpaste/designed-motion-control-v1"
+      ],
+      "attributes": {
+        "marqueeSpeed": {
+          "type": "number"
+        },
+        "marqueeCursor": {
+          "type": "boolean"
+        },
+        "marqueeControls": {
+          "type": "boolean"
+        },
+        "marqueeInteraction": {
+          "type": "string"
+        }
+      },
+      "kinds": [
+        "signoff"
+      ]
+    }
+  },
+  "kinds": {
+    "signoff": {
+      "view": "kinds/signoff/view.js",
+      "pins": [
+        "marquee@1"
+      ],
+      "closure": [
+        "motion-control@1",
+        "marquee@1"
+      ],
+      "imports": [
+        "@patternpaste/designed-core-v1",
+        "@patternpaste/designed-marquee-v1"
+      ],
+      "editor": 1,
+      "render": null,
+      "editorExtension": null,
+      "editorPreview": null,
+      "attributes": {}
+    }
+  }
+}

@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Pattern Paste: Block Patterns for Any Block Theme
- * Description: 62 Core Patterns in the block inserter, all native blocks you edit in WordPress.
- * Version: 1.5.6
+ * Description: 64 Core Patterns in the block inserter and 1 Designed Pattern with full motion, all native blocks you edit in WordPress.
+ * Version: 1.5.8
  * Requires at least: 7.0
  * Requires PHP: 7.4
  * Author: Jake Dickinson
@@ -22,7 +22,9 @@
  * copied from there into the Media Library when a pattern is inserted
  * (inc/media.php).
  *
- * PRO TAKES OVER. The two never run
+ * PRO TAKES OVER. Pattern Paste Pro registers the same blocks, one per kind,
+ * `patternpaste/designed-<kind>`, with the same attributes and saved markup, so
+ * a page built with Free keeps rendering under Pro. The two never run
  * together: Free boots on `plugins_loaded`, after every plugin file is included, and
  * stands down when Pro's bootstrap has run; Pro deactivates Free when it is
  * activated (its inc/takeover.php). Every name Free declares carries
@@ -60,6 +62,9 @@ function pattern_paste_free_boot() {
 		add_action( 'wp_ajax_' . PATTERN_PASTE_FREE_PRO_NOTICE_ACTION, 'pattern_paste_free_dismiss_pro_notice' );
 		return;
 	}
+	// Only a build that carries Designed Patterns has these lines (scripts/build-free-plugin.mjs, designedBlocks()).
+	require PATTERN_PASTE_FREE_DIR . 'inc/motion.php';
+	require PATTERN_PASTE_FREE_DIR . 'designed-sections/patternpaste-designed-sections.php';
 	require PATTERN_PASTE_FREE_DIR . 'inc/assets.php';
 	require PATTERN_PASTE_FREE_DIR . 'inc/patterns.php';
 	require PATTERN_PASTE_FREE_DIR . 'inc/admin.php';

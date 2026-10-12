@@ -15,5 +15,6 @@ if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 
 delete_option( 'pattern_paste_free_media_copy' );
 delete_option( 'pattern_paste_free_inserter_core' );
+delete_option( 'pattern_paste_free_inserter_designed' ); // Only a build with Designed Patterns writes it.
 delete_option( 'pattern_paste_free_media_index' );
 delete_metadata( 'user', 0, 'pattern_paste_free_pro_notice_dismissed', '', true );

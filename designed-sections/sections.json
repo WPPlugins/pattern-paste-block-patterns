@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "signoff",
+    "title": "Signoff",
+    "section": "footer",
+    "description": "Three oversized statements travel in alternating directions above a stationary studio footer with editable brand, contact, navigation and legal details.",
+    "animates": true,
+    "viewWithoutMotion": true,
+    "itemLabel": "phrase",
+    "itemsLabel": "phrases",
+    "also": [
+      "marquee"
+    ]
+  }
+]

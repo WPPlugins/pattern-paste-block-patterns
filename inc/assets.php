@@ -8,8 +8,9 @@
  * turned off. Pattern Paste Pro offers to copy the images a page still names
  * here before this plugin is deleted (its inc/takeover.php).
  *
- * ONE READER. The registered patterns name a file with
- * `pattern_paste_free_image_url()` at registration (patterns/*.php). Which files are here is derived from that markup by
+ * ONE READER. The registered patterns, Core and Designed alike, name a file with
+ * `pattern_paste_free_image_url()` at registration (patterns/*.php,
+ * designed-patterns/*.php). Which files are here is derived from that markup by
  * scripts/build-free-plugin.mjs, never listed by hand.
  *
  * @package PatternPasteFree

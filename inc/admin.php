@@ -4,7 +4,8 @@
  * on/off switches, in Pattern Paste's look (assets/css/admin.css, the same file
  * Pro's screens use).
  *
- * TWO SWITCHES AND ONE QUIET CARD. Core Patterns in the
+ * TWO SWITCHES AND ONE QUIET CARD (three in a build with Designed
+ * Patterns). Core Patterns and Designed Patterns in the
  * inserter (inc/patterns.php reads them) and copying images into the Media
  * Library (inc/media.php, whose option kept its name when it moved here from
  * Settings -> Media). The Pro card is a plain link on this screen only: no
@@ -70,6 +71,7 @@ function pattern_paste_free_switch( $option, $on, $label, $description ) {
 /** The inserter switches and the two cards. The image switch's setting is registered by inc/media.php. */
 function pattern_paste_free_register_settings() {
 	$switches = array( PATTERN_PASTE_FREE_INSERTER_CORE );
+	$switches[] = PATTERN_PASTE_FREE_INSERTER_DESIGNED;
 	foreach ( $switches as $option ) {
 		register_setting(
 			PATTERN_PASTE_FREE_SETTINGS_GROUP,
@@ -94,6 +96,12 @@ function pattern_paste_free_inserter_card() {
 		pattern_paste_free_inserter_core(),
 		__( 'Core Patterns in the inserter', 'pattern-paste-block-patterns' ),
 		__( 'The Core Patterns appear under Patterns, in the Pattern Paste category and their usual categories. Turned off, they leave the inserter; pages that already use them are unchanged.', 'pattern-paste-block-patterns' )
+	);
+	pattern_paste_free_switch(
+		PATTERN_PASTE_FREE_INSERTER_DESIGNED,
+		pattern_paste_free_inserter_designed(),
+		__( 'Designed Patterns in the inserter', 'pattern-paste-block-patterns' ),
+		__( 'The Designed Patterns appear under Patterns, in the Pattern Paste Designed category. Turned off, they leave the inserter; pages that already use them keep their layout and motion.', 'pattern-paste-block-patterns' )
 	);
 }
 
@@ -162,7 +170,7 @@ function pattern_paste_free_settings_page() {
 	echo '<div class="patternpaste-save">';
 	submit_button( null, 'primary', 'submit', false );
 	echo '</div></form>';
-	$pro = __( 'Both paid plans put every Core Pattern and Styled look in this same inserter, with Pattern Paste Pro; the top plan adds every Designed Pattern. Pro takes over from this plugin on activation, and every page you built keeps working.', 'pattern-paste-block-patterns' );
+	$pro = __( 'Both paid plans put every Core Pattern and Styled look in this same inserter, with Pattern Paste Pro; the top plan adds every Designed Pattern. Pro uses the same block, so it takes over from this plugin and every page you built keeps working.', 'pattern-paste-block-patterns' );
 	printf(
 		'<section class="patternpaste-card patternpaste-quiet" id="pattern-paste-free-pro"><h2>%s</h2><p>%s</p><p class="patternpaste-row"><a class="button" href="%s">%s</a></p></section>',
 		esc_html__( 'Get Pro', 'pattern-paste-block-patterns' ),

@@ -1,6 +1,6 @@
 <?php
 /**
- * The free Core Patterns, registered in the block inserter.
+ * The free Core Patterns and Designed Patterns, registered in the block inserter.
  *
  * Each file in patterns/ is a Core Pattern's own markup with the header
  * WordPress reads, written by scripts/build-free-plugin.mjs from the pattern's
@@ -8,6 +8,11 @@
  * Paste catalogue, the same derivation as the catalogue's pattern.php. The
  * markup is core blocks only: no colour and no font of its own, so it takes
  * the active theme's.
+ *
+ * Each file in designed-patterns/ is one free Designed Pattern: the block's
+ * markup as the editor serializes it from the kind's template, which is also
+ * what the site's copy button gives. It joins its own category, so the two
+ * kinds are found, and switched, apart.
  *
  * Registered from each folder's index.php, which the build writes with every
  * file's header fields, so no request reads a header; each pattern is given
@@ -51,6 +56,13 @@ function pattern_paste_free_inserter_core() {
 	return (bool) get_option( PATTERN_PASTE_FREE_INSERTER_CORE, true );
 }
 
+const PATTERN_PASTE_FREE_DESIGNED_CATEGORY = 'patternpaste-designed';
+const PATTERN_PASTE_FREE_INSERTER_DESIGNED = 'pattern_paste_free_inserter_designed';
+
+/** Whether the Designed Patterns are offered in the inserter. */
+function pattern_paste_free_inserter_designed() {
+	return (bool) get_option( PATTERN_PASTE_FREE_INSERTER_DESIGNED, true );
+}
 
 /**
  * Register one of these categories, once, when a pattern joins it: a
@@ -72,6 +84,7 @@ function pattern_paste_free_register_category( $slug ) {
 			PATTERN_PASTE_FREE_STYLED_CATEGORY => __( 'Pattern Paste Styled', 'pattern-paste-block-patterns' ),
 		)
 	);
+	$labels[ PATTERN_PASTE_FREE_DESIGNED_CATEGORY ] = __( 'Pattern Paste Designed', 'pattern-paste-block-patterns' );
 	if ( isset( $labels[ $slug ] ) && ! WP_Block_Pattern_Categories_Registry::get_instance()->is_registered( $slug ) ) {
 		register_block_pattern_category( $slug, array( 'label' => $labels[ $slug ] ) );
 	}
@@ -123,6 +136,9 @@ function pattern_paste_free_register_patterns() {
 	if ( pattern_paste_free_inserter_core() ) {
 		pattern_paste_free_register_folder( 'patterns', array() );
 		pattern_paste_free_register_folder( 'set-pages', array() );
+	}
+	if ( pattern_paste_free_inserter_designed() ) {
+		pattern_paste_free_register_folder( 'designed-patterns', array( PATTERN_PASTE_FREE_DESIGNED_CATEGORY ) );
 	}
 }
 add_action( 'init', 'pattern_paste_free_register_patterns', 20 );

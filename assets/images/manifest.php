@@ -157,6 +157,11 @@ return array(
 		'mime'    => 'image/webp',
 		'sources' => array( '1068a642718369f5' ),
 	),
+	'wp-country-lane.webp' => array(
+		'sha256'  => 'fbd1380f9555125997920669bbd3341c16084429a8d2fe7da38adb36f9b1518a',
+		'mime'    => 'image/webp',
+		'sources' => array( '0c9ba96cc22c41de' ),
+	),
 	'wp-dried-flowers.webp' => array(
 		'sha256'  => '00afab7906ca8d767f6cbb92d8cc5adb490fb965916aafc2be898fd857c4f264',
 		'mime'    => 'image/webp',
@@ -181,6 +186,16 @@ return array(
 		'sha256'  => '33ae836327a4b1c99f211409c2a4142e77f9ac663ac962c65d1e386ccf4c8cd8',
 		'mime'    => 'image/webp',
 		'sources' => array( 'c1b41ac4e766f914' ),
+	),
+	'wp-golfer-mid-swing.webp' => array(
+		'sha256'  => '3b6efc74d57f566e523cf7669c3296f0757c585304b78afa7f465dc435d4b73d',
+		'mime'    => 'image/webp',
+		'sources' => array( 'bd86776420956c42' ),
+	),
+	'wp-hillside-hikers.webp' => array(
+		'sha256'  => 'e77a980d9bcb5ae4b85eebfb7fc94d82d2d2d98dc52e24b72600a058233557c3',
+		'mime'    => 'image/webp',
+		'sources' => array( '72bf30baf4f21514' ),
 	),
 	'wp-himalayan-peaks.webp' => array(
 		'sha256'  => 'e50df38f7f514b4038275de249212a610972723a60d9ca88a031f683b6f93149',
