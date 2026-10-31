@@ -4,7 +4,7 @@
  * Slug: patternpaste/table-feature-checklist
  * Categories: featured, text, patternpaste-core
  * Keywords: features, checklist, matrix, table, tiers, capabilities, plans
- * Description: A comprehensive multi-category capability matrix in a fixed core table: features grouped under clear category subheaders across four plan tiers with checkmarks, numerical caps, and plan details.
+ * Description: A comprehensive multi-category capability matrix in a fixed core table: features grouped under clear category subheaders across three plan tiers with checkmarks, numerical caps, and plan details.
  * Viewport width: 1400
  *
  * Generated from the Pattern Paste catalogue by scripts/build-free-plugin.mjs.

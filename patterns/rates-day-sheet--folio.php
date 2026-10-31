@@ -33,8 +33,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"margin":{"top":"clamp(1.75rem, 3vw, 2.25rem)","bottom":"0"},"blockGap":{"top":"0.5rem","left":"1.5rem"}}},"layout":{"type":"flex","justifyContent":"left"}} -->
-<div class="wp-block-buttons" style="margin-top:clamp(1.75rem, 3vw, 2.25rem);margin-bottom:0"><!-- wp:button {"url":"/contact/","style":{"border":{"radius":"0px"},"color":{"background":"#141517","text":"#efe9df"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"1.375rem","right":"1.375rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontWeight":"500","letterSpacing":"0"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/contact/" style="border-radius:0px;color:#efe9df;background-color:#141517;padding-top:0.875rem;padding-right:1.375rem;padding-bottom:0.875rem;padding-left:1.375rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:500;letter-spacing:0">Book a day</a></div>
+<div class="wp-block-buttons" style="margin-top:clamp(1.75rem, 3vw, 2.25rem);margin-bottom:0"><!-- wp:button {"url":"/rates-and-contact/#contact","style":{"border":{"radius":"0px"},"color":{"background":"#141517","text":"#efe9df"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"1.375rem","right":"1.375rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontWeight":"500","letterSpacing":"0"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/rates-and-contact/#contact" style="border-radius:0px;color:#efe9df;background-color:#141517;padding-top:0.875rem;padding-right:1.375rem;padding-bottom:0.875rem;padding-left:1.375rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:500;letter-spacing:0">Book a day</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->

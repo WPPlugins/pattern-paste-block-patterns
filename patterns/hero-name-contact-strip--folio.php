@@ -39,8 +39,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"0.25rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:buttons {"style":{"spacing":{"blockGap":{"top":"0.5rem","left":"1.5rem"}}},"layout":{"type":"flex","justifyContent":"left"}} -->
-<div class="wp-block-buttons"><!-- wp:button {"url":"/contact/","style":{"border":{"radius":"0px"},"color":{"background":"#141517","text":"#efe9df"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"1.5rem","right":"1.5rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontWeight":"500"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/contact/" style="border-radius:0px;color:#efe9df;background-color:#141517;padding-top:0.875rem;padding-right:1.5rem;padding-bottom:0.875rem;padding-left:1.5rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:500">Book a day</a></div>
+<div class="wp-block-buttons"><!-- wp:button {"url":"/rates-and-contact/#contact","style":{"border":{"radius":"0px"},"color":{"background":"#141517","text":"#efe9df"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"1.5rem","right":"1.5rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontWeight":"500"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/rates-and-contact/#contact" style="border-radius:0px;color:#efe9df;background-color:#141517;padding-top:0.875rem;padding-right:1.5rem;padding-bottom:0.875rem;padding-left:1.5rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:500">Book a day</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"url":"/work/","style":{"border":{"radius":"0px"},"color":{"background":"transparent","text":"#141517"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"0","right":"0.875rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontSize":"1rem","fontWeight":"400","textDecoration":"underline"}}} -->

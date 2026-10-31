@@ -4,7 +4,7 @@ Tags: block patterns, patterns, block editor, site editor, animation
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.8
+Stable tag: 1.5.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -104,6 +104,5 @@ In this plugin's support forum on WordPress.org.
 
 == Changelog ==
 
-= 1.5.8 =
-* Signoff, a Designed Pattern: a footer whose three statements travel in alternating directions.
-* Two image-led cover patterns: Cover window and Cover seam stamp.
+= 1.5.10 =
+* Maintenance: a bundled script library was rebuilt at the same version. Nothing on your pages changes.

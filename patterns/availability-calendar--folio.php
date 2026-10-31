@@ -35,8 +35,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"margin":{"top":"0.25rem","bottom":"0"},"blockGap":{"top":"0.5rem","left":"1.5rem"}}},"layout":{"type":"flex","justifyContent":"left"}} -->
-<div class="wp-block-buttons" style="margin-top:0.25rem;margin-bottom:0"><!-- wp:button {"url":"/contact/","style":{"border":{"radius":"0px"},"color":{"background":"transparent","text":"#141517"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"0","right":"0.875rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontSize":"1rem","fontWeight":"400","textDecoration":"underline"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-custom-font-size wp-element-button" href="/contact/" style="border-radius:0px;color:#141517;background-color:transparent;padding-top:0.875rem;padding-right:0.875rem;padding-bottom:0.875rem;padding-left:0;font-size:1rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:400;text-decoration:underline">Hold a date</a></div>
+<div class="wp-block-buttons" style="margin-top:0.25rem;margin-bottom:0"><!-- wp:button {"url":"/rates-and-contact/#contact","style":{"border":{"radius":"0px"},"color":{"background":"transparent","text":"#141517"},"spacing":{"padding":{"top":"0.875rem","bottom":"0.875rem","left":"0","right":"0.875rem"}},"typography":{"fontFamily":"Helvetica Neue, Helvetica, Arial, sans-serif","fontSize":"1rem","fontWeight":"400","textDecoration":"underline"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-custom-font-size wp-element-button" href="/rates-and-contact/#contact" style="border-radius:0px;color:#141517;background-color:transparent;padding-top:0.875rem;padding-right:0.875rem;padding-bottom:0.875rem;padding-left:0;font-size:1rem;font-family:Helvetica Neue, Helvetica, Arial, sans-serif;font-weight:400;text-decoration:underline">Hold a date</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>

@@ -541,7 +541,7 @@ return array(
 		'title'         => __( 'Feature checklist matrix', 'pattern-paste-block-patterns' ),
 		'categories'    => array( 'featured', 'text', 'patternpaste-core' ),
 		'keywords'      => array( 'features', 'checklist', 'matrix', 'table', 'tiers', 'capabilities', 'plans' ),
-		'description'   => __( 'A comprehensive multi-category capability matrix in a fixed core table: features grouped under clear category subheaders across four plan tiers with checkmarks, numerical caps, and plan details.', 'pattern-paste-block-patterns' ),
+		'description'   => __( 'A comprehensive multi-category capability matrix in a fixed core table: features grouped under clear category subheaders across three plan tiers with checkmarks, numerical caps, and plan details.', 'pattern-paste-block-patterns' ),
 		'viewportWidth' => 1400,
 	),
 	array(
