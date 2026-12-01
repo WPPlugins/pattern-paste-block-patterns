@@ -319,8 +319,10 @@ add_action( 'init', function () {
     }
 
     // The data every editor version reads, on one handle with no file of its own.
-    wp_register_script( 'patternpaste-designed-editor-data', false, array(), false, true );
-    wp_add_inline_script( 'patternpaste-designed-editor-data', 'window.patternpasteDesignedSections = ' . wp_json_encode( $editor_sections ) . '; window.patternpasteDesignedEditorPreviews = ' . wp_json_encode( $editor_previews ) . ';', 'before' );
+    // Its version is the data's own hash: Plugin Check refuses a false version even on a handle with no file.
+    $editor_data = 'window.patternpasteDesignedSections = ' . wp_json_encode( $editor_sections ) . '; window.patternpasteDesignedEditorPreviews = ' . wp_json_encode( $editor_previews ) . ';';
+    wp_register_script( 'patternpaste-designed-editor-data', false, array(), substr( md5( $editor_data ), 0, 12 ), true );
+    wp_add_inline_script( 'patternpaste-designed-editor-data', $editor_data, 'before' );
     // Each editor version in use: runtime/editor/v<N>/, its role marks first.
     $roles = array();
     foreach ( array_keys( $editor_versions ) as $n ) {
@@ -352,7 +354,7 @@ add_action( 'init', function () {
         $editor_kinds = array( 'patternpaste-designed-editor-kinds' );
         $editor_base = 'patternpaste-designed-editor-kinds'; // It opens with the base sheet: one copy, not two.
     }
-    wp_register_style( 'patternpaste-designed-editor-styles', false, array( $editor_base ) );
+    wp_register_style( 'patternpaste-designed-editor-styles', false, array( $editor_base ), $version( $editor_sheet ) );
     add_action( 'enqueue_block_assets', static function () use ( $editor_kinds ) {
         if ( ! is_admin() ) { return; }
         foreach ( $editor_kinds as $style ) { wp_enqueue_style( $style ); }

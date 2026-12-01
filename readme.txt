@@ -2,13 +2,13 @@
 Contributors: jakedickinson
 Tags: block patterns, patterns, block editor, site editor, animation
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.10
+Stable tag: 1.5.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-64 Core Patterns plus 60 variations in your block inserter and 1 Designed Pattern with full motion. Native blocks, your theme's colours, nothing locked.
+64 Core Patterns plus 60 variations in the inserter and 1 Designed Pattern with full motion. Native blocks, your theme's colours, nothing locked.
 
 == Description ==
 
@@ -104,5 +104,5 @@ In this plugin's support forum on WordPress.org.
 
 == Changelog ==
 
-= 1.5.10 =
-* Maintenance: a bundled script library was rebuilt at the same version. Nothing on your pages changes.
+= 1.5.11 =
+* Tested up to WordPress 7.2. It still installs on 7.0.

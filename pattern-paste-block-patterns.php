@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Pattern Paste: Block Patterns for Any Block Theme
  * Description: 64 Core Patterns in the block inserter and 1 Designed Pattern with full motion, all native blocks you edit in WordPress.
- * Version: 1.5.10
+ * Version: 1.5.11
  * Requires at least: 7.0
  * Requires PHP: 7.4
  * Author: Jake Dickinson
